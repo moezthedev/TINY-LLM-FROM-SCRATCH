@@ -1,0 +1,8 @@
+torch
+numpy
+tqdm
+sentencepiece
+requests
+beautifulsoup4
+nltk
+pdfplumber

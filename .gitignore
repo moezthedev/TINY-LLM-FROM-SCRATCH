@@ -1,0 +1,11 @@
+tokenizer/
+data.txt
+tokenizer/health_tokenizer.model
+# Ignore model checkpoints and logs
+checkpoints/
+logs/
+__pycache__/
+*.pyc
+venv/
+.env/
+data/
